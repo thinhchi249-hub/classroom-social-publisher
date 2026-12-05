@@ -1,0 +1,12 @@
+{
+  "layout": "amber-folk",
+  "subtitle": "",
+  "position": "top",
+  "lettering": "handwritten",
+  "title_color": "#fff1d9",
+  "subtitle_color": "#8b381f",
+  "accent_color": "#f49a55",
+  "shade": 0.63,
+  "title_scale": 1.04,
+  "accent": true
+}

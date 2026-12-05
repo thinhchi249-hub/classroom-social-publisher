@@ -1,0 +1,4 @@
+interface:
+  display_name: "学生版双平台发布"
+  short_description: "从成片抽帧套用弹唱封面，写抖音和小红书文案并准备到发布前"
+  default_prompt: "用 $classroom-social-publisher 把我这条成片准备到抖音和小红书，停在发布前。"
